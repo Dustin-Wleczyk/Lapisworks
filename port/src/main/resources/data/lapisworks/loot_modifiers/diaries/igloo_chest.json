@@ -1,0 +1,8 @@
+{
+  "condition": {
+    "loot_table_id": "minecraft:chests/igloo_chest",
+    "type": "neoforge:loot_table_id"
+  },
+  "table": "lapisworks:diaries/low",
+  "type": "neoforge:add_table"
+}

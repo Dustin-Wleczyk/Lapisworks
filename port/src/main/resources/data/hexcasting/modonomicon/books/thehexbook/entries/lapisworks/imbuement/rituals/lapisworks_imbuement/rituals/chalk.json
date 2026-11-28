@@ -1,0 +1,130 @@
+{
+  "category": "hexcasting:lapisworks/imbuement/rituals",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "lapisworks:chalk"
+  },
+  "id": "hexcasting:lapisworks/imbuement/rituals/lapisworks_imbuement/rituals/chalk",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.imbuement.rituals.chalk.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.imbuement.rituals.chalk.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe_id_1": "lapisworks:base/chalk",
+      "text": "guide.lapisworks.imbuement.rituals.chalk.1.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.lapisworks.imbuement.rituals.chalk.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:stamp_dawg",
+      "recipe_id_1": "lapisworks:base/stamp",
+      "text": "guide.lapisworks.imbuement.rituals.chalk.3.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "text": "guide.lapisworks.imbuement.rituals.chalk.4.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "recipe_id_1": "lapisworks:base/tuneable_amethyst",
+      "text": "guide.lapisworks.imbuement.rituals.chalk.5.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:tune_amethyst",
+      "input": "guide.lapisworks.imbuement.rituals.chalk.6.input",
+      "op_id": "lapisworks:tune_amethyst",
+      "output": "",
+      "text": "guide.lapisworks.imbuement.rituals.chalk.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:get_amethyst_tuning",
+      "input": "guide.lapisworks.imbuement.rituals.chalk.7.input",
+      "op_id": "lapisworks:get_amethyst_tuning",
+      "output": "guide.lapisworks.imbuement.rituals.chalk.7.output",
+      "text": "guide.lapisworks.imbuement.rituals.chalk.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_8",
+      "text": "guide.lapisworks.imbuement.rituals.chalk.8.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

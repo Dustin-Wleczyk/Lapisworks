@@ -1,0 +1,124 @@
+{
+  "category": "hexcasting:lapisworks/great",
+  "condition": {
+    "advancement": "lapisworks:rediscover_quenched_indigo",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/possiblythecoolestthingihaveeverproduced.png"
+  },
+  "id": "hexcasting:lapisworks/great/lapisworks_great/quenched_indigo",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.great.quenched_indigo.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_quenched_indigo",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lore",
+      "text": "pages.lapisworks.great.quenched_indigo.lore",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_quenched_indigo/shape_0",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:quenched_indigo0",
+      "input": "",
+      "op_id": "lapisworks:quenched_indigo0",
+      "output": "",
+      "text": "pages.lapisworks.great.quenched_indigo.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_quenched_indigo/shape_1",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:quenched_indigo1",
+      "input": "",
+      "op_id": "lapisworks:quenched_indigo1",
+      "output": "",
+      "text": "pages.lapisworks.great.quenched_indigo.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_quenched_indigo/shape_2",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:quenched_indigo2",
+      "input": "",
+      "op_id": "lapisworks:quenched_indigo2",
+      "output": "",
+      "text": "pages.lapisworks.great.quenched_indigo.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_quenched_indigo/shape_3",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:quenched_indigo3",
+      "input": "",
+      "op_id": "lapisworks:quenched_indigo3",
+      "output": "",
+      "text": "pages.lapisworks.great.quenched_indigo.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_quenched_indigo/shape_4",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:quenched_indigo4",
+      "input": "",
+      "op_id": "lapisworks:quenched_indigo4",
+      "output": "",
+      "text": "pages.lapisworks.great.quenched_indigo.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_quenched_indigo/shape_5",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:quenched_indigo5",
+      "input": "",
+      "op_id": "lapisworks:quenched_indigo5",
+      "output": "",
+      "text": "pages.lapisworks.great.quenched_indigo.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_quenched_indigo",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "explanation",
+      "text": "pages.lapisworks.great.quenched_indigo.explanation",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 5,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

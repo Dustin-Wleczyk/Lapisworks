@@ -1,0 +1,5 @@
+{
+  "type": "lapisworks:mold_amel",
+  "input": "lapisworks:staves/amel_ring",
+  "output": "lapisworks:staves/amel_ring2"
+}

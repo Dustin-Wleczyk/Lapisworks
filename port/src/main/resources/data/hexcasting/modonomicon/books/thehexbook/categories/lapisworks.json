@@ -1,0 +1,12 @@
+{
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "description": "guide.lapisworks.lapisworks.0.category_description",
+  "display_mode": "index",
+  "icon": {
+    "id": "minecraft:lapis_lazuli"
+  },
+  "name": "categories.lapisworks.lapisworks",
+  "sort_number": 1
+}

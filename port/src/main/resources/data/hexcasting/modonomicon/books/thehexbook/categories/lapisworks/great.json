@@ -1,0 +1,12 @@
+{
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "description": "categories.lapisworks.lapisworks.great.desc",
+  "display_mode": "index",
+  "icon": {
+    "id": "lapisworks:wizard_diaries"
+  },
+  "name": "categories.lapisworks.lapisworks.great",
+  "sort_number": 2
+}

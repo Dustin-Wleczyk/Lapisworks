@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="lapisworks_acceptance"
+version="1"
+displayName="Lapisworks Acceptance"
+[[dependencies.lapisworks_acceptance]]
+modId="lapisworks"
+type="required"
+versionRange="[1.5.8.6+26.3.1]"
+ordering="AFTER"
+side="SERVER"

@@ -1,0 +1,57 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "lapisworks:amel_jar"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_imbuement/jar",
+  "name": "pages.lapisworks.imbuement.jar.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.imbuement.jar.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "item": {
+        "id": "lapisworks:amel_jar"
+      },
+      "text": "guide.lapisworks.imbuement.jar.1.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "recipe_id_1": "lapisworks:base/energy_container",
+      "text": "guide.lapisworks.imbuement.jar.2.text",
+      "title1": "item.lapisworks.energy_container",
+      "type": "modonomicon:crafting_recipe"
+    }
+  ],
+  "sort_number": 7,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

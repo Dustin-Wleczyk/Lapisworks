@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["AGG", "GDG", "GGM"],
+  "key": {
+    "A": "hexcasting:charged_amethyst",
+    "G": "minecraft:gold_ingot",
+    "D": "minecraft:diamond",
+    "M": "#lapisworks:amel"
+  },
+  "result": {"id": "lapisworks:staves/amel_ring"}
+}

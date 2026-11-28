@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SDS",
+    "GCG",
+    "SAS"
+  ],
+  "key": {
+    "S": "hexcasting:slate",
+    "C": "hexcasting:charged_amethyst",
+    "D": "minecraft:diamond",
+    "A": "#lapisworks:amel",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "lapisworks:mind"
+  }
+}

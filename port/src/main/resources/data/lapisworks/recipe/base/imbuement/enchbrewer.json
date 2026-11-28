@@ -1,0 +1,6 @@
+{
+    "type": "lapisworks:amel_imbuement",
+    "normal": "minecraft:brewing_stand",
+    "fullamel": "lapisworks:amel_constructs/enchbrewer",
+    "cost": 10
+}

@@ -1,0 +1,16 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "category_to_open": "hexcasting:lapisworks/imbuement/rituals",
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "icon": {
+    "id": "lapisworks:chalk"
+  },
+  "id": "hexcasting:lapisworks/imbuement/category_rituals",
+  "name": "categories.lapisworks.lapisworks.imbuement.rituals.title",
+  "sort_number": 0,
+  "type": "modonomicon:category_link",
+  "x": 0,
+  "y": 0
+}

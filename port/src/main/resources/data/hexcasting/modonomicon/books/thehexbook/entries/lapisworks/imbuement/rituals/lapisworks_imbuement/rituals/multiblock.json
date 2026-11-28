@@ -1,0 +1,64 @@
+{
+  "category": "hexcasting:lapisworks/imbuement/rituals",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/whycantihavemycakeandeatittooitsmyfuckingcakewdymicanteatitbutrenderable.png"
+  },
+  "id": "hexcasting:lapisworks/imbuement/rituals/lapisworks_imbuement/rituals/multiblock",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.imbuement.rituals.multiblock.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.imbuement.rituals.multiblock.0.text",
+      "title": "",
+      "type": "hexcasting:formatted_text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.lapisworks.imbuement.rituals.multiblock.1.text",
+      "title": "",
+      "type": "hexcasting:formatted_text"
+    },
+    {
+      "border": true,
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "images": [
+        "lapisworks:textures/entries/step1grandritual.png",
+        "lapisworks:textures/entries/step2grandritual.png",
+        "lapisworks:textures/entries/step3grandritual.png",
+        "lapisworks:textures/entries/altgrandritual.png"
+      ],
+      "text": "guide.lapisworks.imbuement.rituals.multiblock.2.text",
+      "title": "",
+      "type": "modonomicon:image"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,38 @@
+import groovy.json.JsonSlurper
+import java.security.MessageDigest
+
+// Project-local production references configure identically in an export and
+// in the aggregate. Optional fixture providers remain outside the mod JAR.
+def repository = rootProject.file(providers.gradleProperty('hexLocalMaven').getOrElse('.local-maven'))
+def inputs = new JsonSlurper().parse(file('provider-lock.json'))
+repositories.maven {
+    url = repository
+    metadataSources { artifact() }
+    content {
+        inputs.each { input ->
+            def (group, name, version) = input.coordinate.tokenize(':')
+            includeModule(group, name)
+        }
+    }
+}
+inputs.each { input ->
+    def jar = new File(repository, input.path)
+    def digest = MessageDigest.getInstance('SHA-256').digest(jar.bytes).encodeHex().toString()
+    if (digest != input.sha256) throw new GradleException("Unexpected provider archive for ${input.coordinate}")
+
+    if (input.compile != false) dependencies.add('compileOnly', input.coordinate)
+    if (input.acceptanceCompile != false) dependencies.add('acceptanceCompileOnly', input.coordinate)
+    def stage = true
+    if (input.runtimeFlag != null) {
+        def flag = providers.gradleProperty(input.runtimeFlag as String)
+        stage = input.runtimeFlagPresence == true
+            ? flag.isPresent()
+            : flag.map { it.isEmpty() || it.toBoolean() }.getOrElse(false)
+    }
+    if (stage) {
+        def provider = configurations.detachedConfiguration(dependencies.create(input.coordinate))
+        tasks.named('stageAcceptance') {
+            from(provider) { rename { input.runtimeName } }
+        }
+    }
+}

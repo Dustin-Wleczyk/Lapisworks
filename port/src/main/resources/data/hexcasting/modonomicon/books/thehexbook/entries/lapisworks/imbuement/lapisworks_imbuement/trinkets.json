@@ -1,0 +1,233 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "minecraft:totem_of_undying"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_imbuement/trinkets",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.imbuement.trinkets.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.imbuement.trinkets.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "item": {
+        "id": "lapisworks:amel_constructs/focus_necklace/1"
+      },
+      "text": "guide.lapisworks.imbuement.trinkets.1.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "recipe_id_1": "lapisworks:base/focus_necklace",
+      "text": "guide.lapisworks.imbuement.trinkets.2.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:read_necklace",
+      "input": "",
+      "op_id": "lapisworks:read_necklace",
+      "output": "guide.lapisworks.imbuement.trinkets.3.output",
+      "text": "guide.lapisworks.imbuement.trinkets.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:write_necklace",
+      "input": "guide.lapisworks.imbuement.trinkets.4.input",
+      "op_id": "lapisworks:write_necklace",
+      "output": "",
+      "text": "guide.lapisworks.imbuement.trinkets.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:readable_necklace",
+      "input": "",
+      "op_id": "lapisworks:readable_necklace",
+      "output": "guide.lapisworks.imbuement.trinkets.5.output",
+      "text": "guide.lapisworks.imbuement.trinkets.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:writeable_necklace",
+      "input": "",
+      "op_id": "lapisworks:writeable_necklace",
+      "output": "guide.lapisworks.imbuement.trinkets.6.output",
+      "text": "guide.lapisworks.imbuement.trinkets.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "border": false,
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_7",
+      "images": [
+        "lapisworks:textures/entries/focineckli.png"
+      ],
+      "text": "guide.lapisworks.imbuement.trinkets.7.text",
+      "title": "",
+      "type": "modonomicon:image"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_8",
+      "item": {
+        "id": "lapisworks:totem_necklace"
+      },
+      "text": "guide.lapisworks.imbuement.trinkets.8.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_9",
+      "recipe_id_1": "lapisworks:base/totem_necklace",
+      "text": "guide.lapisworks.imbuement.trinkets.9.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_10",
+      "item": {
+        "id": "lapisworks:collar"
+      },
+      "text": "guide.lapisworks.imbuement.trinkets.10.text",
+      "title": "guide.lapisworks.imbuement.trinkets.10.title",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_11",
+      "recipe_id_1": "lapisworks:base/making_collar",
+      "text": "guide.lapisworks.imbuement.trinkets.11.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_12",
+      "text": "guide.lapisworks.imbuement.trinkets.12.text",
+      "title": "",
+      "type": "hexcasting:formatted_text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_13",
+      "item": {
+        "id": "minecraft:gold_ingot"
+      },
+      "text": "guide.lapisworks.imbuement.trinkets.13.text",
+      "title": "guide.lapisworks.imbuement.trinkets.13.title",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_14",
+      "item": {
+        "id": "hexcasting:focus"
+      },
+      "text": "guide.lapisworks.imbuement.trinkets.14.text",
+      "title": "guide.lapisworks.imbuement.trinkets.14.title",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_15",
+      "item": {
+        "id": "hexcasting:charged_amethyst"
+      },
+      "text": "guide.lapisworks.imbuement.trinkets.15.text",
+      "title": "guide.lapisworks.imbuement.trinkets.15.title",
+      "type": "modonomicon:spotlight"
+    }
+  ],
+  "sort_number": 8,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

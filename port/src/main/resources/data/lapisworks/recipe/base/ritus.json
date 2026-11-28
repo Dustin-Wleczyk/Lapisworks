@@ -1,0 +1,17 @@
+{
+  "key": {
+    "A": "#lapisworks:amel",
+    "C": "hexcasting:charged_amethyst",
+    "G": "minecraft:gold_ingot",
+    "S": "hexcasting:slate"
+  },
+  "pattern": [
+    " A ",
+    "SCS",
+    "AGA"
+  ],
+  "result": {
+    "id": "lapisworks:ritus"
+  },
+  "type": "minecraft:crafting_shaped"
+}

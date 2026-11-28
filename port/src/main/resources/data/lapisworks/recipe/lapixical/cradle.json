@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IAI",
+    "R R",
+    "ICI"
+  ],
+  "key": {
+    "A": "#lapisworks:amel",
+    "R": "hexcasting:charged_amethyst",
+    "C": "minecraft:lightning_rod",
+    "I": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "lapisworks:cradle"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hexical"
+    }
+  ]
+}

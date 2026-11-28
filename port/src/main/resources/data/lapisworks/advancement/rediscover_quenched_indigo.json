@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "grant": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.lapisworks.rediscover_quenched_indigo.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "lapisworks:wizard_diaries"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.lapisworks.rediscover_quenched_indigo.name"
+    }
+  },
+  "parent": "lapisworks:got_lapis"
+}

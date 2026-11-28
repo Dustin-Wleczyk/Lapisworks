@@ -1,0 +1,6 @@
+{
+  "type": "lapisworks:amel_imbuement",
+  "normal": "minecraft:glass_bottle",
+  "fullamel": "lapisworks:amel_jar",
+  "cost": 5
+}

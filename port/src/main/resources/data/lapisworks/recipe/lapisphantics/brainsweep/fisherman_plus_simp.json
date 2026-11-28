@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hierophantics"
+    }
+  ],
+  "type": "hexcasting:brainsweep",
+  "blockIn": {
+    "type": "hexcasting:state",
+    "state": {
+      "id": "lapisworks:mind",
+      "properties": {
+        "filled": "14"
+      }
+    }
+  },
+  "cost": 1000000,
+  "entityIn": {
+    "type": "hexcasting:villager",
+    "minLevel": 5,
+    "profession": "minecraft:fisherman"
+  },
+  "result": {
+    "id": "lapisworks:chariotmind",
+    "properties": {
+      "nonmaxlevel": "false"
+    }
+  }
+}

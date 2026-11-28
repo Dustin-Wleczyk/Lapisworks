@@ -1,0 +1,10 @@
+[
+  {
+    "coordinate": "org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41",
+    "path": "org/hexcasting/addons/fixture/hexal/0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41/hexal-0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41.jar",
+    "runtimeName": "hexal-0.3.1+26.3.1.jar",
+    "sha256": "4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41",
+    "scope": "lapisworks-runtime",
+    "runtimeFlag": "hexAcceptanceHexal"
+  }
+]

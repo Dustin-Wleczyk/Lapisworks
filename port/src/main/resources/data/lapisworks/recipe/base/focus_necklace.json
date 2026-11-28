@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "GAG",
+    " F "
+  ],
+  "key": {
+    "G": "minecraft:gold_nugget",
+    "A": "#lapisworks:amel",
+    "F": "hexcasting:focus"
+  },
+  "result": {
+    "id": "lapisworks:amel_constructs/focus_necklace/1"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "grant": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.lapisworks.rediscover_hastenature.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "lapisworks:wizard_diaries"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.lapisworks.rediscover_hastenature.name"
+    }
+  },
+  "parent": "lapisworks:got_lapis"
+}

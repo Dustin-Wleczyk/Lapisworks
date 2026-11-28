@@ -1,0 +1,7 @@
+{
+  "cost": 10,
+  "fullamel": "lapisworks:staves/amel_staff",
+  "normal": "hexcasting:staff/dark_oak",
+  "partamel": "lapisworks:staves/incomplete/dark_oak",
+  "type": "lapisworks:amel_imbuement"
+}

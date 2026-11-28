@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "be_enlightened_and_be_a_lapisworker": {
+      "conditions": {
+        "player": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "hexcasting:enlightenment": true,
+                "lapisworks:got_lapis": true
+              }
+            }
+          },
+          "type": "minecraft:entity_properties"
+        }
+      },
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.lapisworks.enlightened.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "lapisworks:amel"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.lapisworks.enlightened.name"
+    }
+  },
+  "parent": "lapisworks:got_lapis"
+}

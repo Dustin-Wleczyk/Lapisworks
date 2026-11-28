@@ -1,0 +1,7 @@
+{
+	"render_type": "minecraft:translucent",
+    "parent": "lapisworks:block/mind/minde",
+    "textures": {
+        "9": "lapisworks:block/mind/mind"
+    }
+}

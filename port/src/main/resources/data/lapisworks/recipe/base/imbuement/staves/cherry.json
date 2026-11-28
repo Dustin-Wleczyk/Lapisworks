@@ -1,0 +1,7 @@
+{
+  "cost": 10,
+  "fullamel": "lapisworks:staves/amel_staff",
+  "normal": "hexcasting:staff/cherry",
+  "partamel": "lapisworks:staves/incomplete/cherry",
+  "type": "lapisworks:amel_imbuement"
+}

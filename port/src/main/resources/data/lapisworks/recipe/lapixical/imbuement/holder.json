@@ -1,0 +1,12 @@
+{
+  "type": "lapisworks:amel_imbuement",
+  "normal": "hexical:pedestal",
+  "fullamel": "lapisworks:amel_constructs/holder",
+  "cost": 15,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hexical"
+    }
+  ]
+}

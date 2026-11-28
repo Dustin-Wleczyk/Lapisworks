@@ -1,0 +1,342 @@
+{
+  "category": "hexcasting:lapisworks/great",
+  "condition": {
+    "advancement": "lapisworks:rediscover_flay_artmind",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "minecraft:jukebox"
+  },
+  "id": "hexcasting:lapisworks/great/lapisworks_great/flay_artmind",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.great.flay_artmind.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lore",
+      "text": "pages.lapisworks.great.flay_artmind.lore",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind/shape_0",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:flay_artmind0",
+      "input": "vector, vector",
+      "op_id": "lapisworks:flay_artmind0",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind/shape_1",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:flay_artmind1",
+      "input": "vector, vector",
+      "op_id": "lapisworks:flay_artmind1",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind/shape_2",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:flay_artmind2",
+      "input": "vector, vector",
+      "op_id": "lapisworks:flay_artmind2",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind/shape_3",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:flay_artmind3",
+      "input": "vector, vector",
+      "op_id": "lapisworks:flay_artmind3",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind/shape_4",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:flay_artmind4",
+      "input": "vector, vector",
+      "op_id": "lapisworks:flay_artmind4",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "budding",
+      "item": {
+        "id": "minecraft:budding_amethyst"
+      },
+      "text": "pages.lapisworks.great.flay_artmind.budding_amethyst",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "jukebox",
+      "item": {
+        "id": "lapisworks:amel_constructs/live_jukebox"
+      },
+      "text": "pages.lapisworks.great.flay_artmind.live_jukebox",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:teach_song",
+      "input": "vector, [0–24], 0–20",
+      "op_id": "lapisworks:teach_song",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.teach_song.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:song_purification",
+      "input": "vector",
+      "op_id": "lapisworks:song_purification",
+      "output": "list, number",
+      "text": "pages.lapisworks.great.flay_artmind.song_purification.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "impetus",
+      "item": {
+        "id": "lapisworks:amel_constructs/simple_impetus"
+      },
+      "text": "pages.lapisworks.great.flay_artmind.simple_impetus1",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "impetus_trigger",
+      "text": "pages.lapisworks.great.flay_artmind.simple_impetus2",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:teach_simp",
+      "input": "vector, pattern",
+      "op_id": "lapisworks:teach_simp",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.teach_simp.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:ask_simp",
+      "input": "vector",
+      "op_id": "lapisworks:ask_simp",
+      "output": "pattern | null",
+      "text": "pages.lapisworks.great.flay_artmind.ask_simp.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "entity_intro",
+      "text": "pages.lapisworks.great.flay_artmind.entity_imbuement",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "children": [
+          {
+            "advancement": "lapisworks:enlightened",
+            "flag": "mod:lapisworks",
+            "type": "hexcasting:guide_visibility"
+          },
+          {
+            "advancement": "lapisworks:rediscover_flay_artmind/shape_0",
+            "flag": "mod:lapisworks",
+            "type": "hexcasting:guide_visibility"
+          }
+        ],
+        "type": "modonomicon:and"
+      },
+      "id": "lapisworks:flay_artmind_entity0",
+      "input": "entity, vector",
+      "op_id": "lapisworks:flay_artmind0",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.alternative_summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "children": [
+          {
+            "advancement": "lapisworks:enlightened",
+            "flag": "mod:lapisworks",
+            "type": "hexcasting:guide_visibility"
+          },
+          {
+            "advancement": "lapisworks:rediscover_flay_artmind/shape_1",
+            "flag": "mod:lapisworks",
+            "type": "hexcasting:guide_visibility"
+          }
+        ],
+        "type": "modonomicon:and"
+      },
+      "id": "lapisworks:flay_artmind_entity1",
+      "input": "entity, vector",
+      "op_id": "lapisworks:flay_artmind1",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.alternative_summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "children": [
+          {
+            "advancement": "lapisworks:enlightened",
+            "flag": "mod:lapisworks",
+            "type": "hexcasting:guide_visibility"
+          },
+          {
+            "advancement": "lapisworks:rediscover_flay_artmind/shape_2",
+            "flag": "mod:lapisworks",
+            "type": "hexcasting:guide_visibility"
+          }
+        ],
+        "type": "modonomicon:and"
+      },
+      "id": "lapisworks:flay_artmind_entity2",
+      "input": "entity, vector",
+      "op_id": "lapisworks:flay_artmind2",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.alternative_summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "children": [
+          {
+            "advancement": "lapisworks:enlightened",
+            "flag": "mod:lapisworks",
+            "type": "hexcasting:guide_visibility"
+          },
+          {
+            "advancement": "lapisworks:rediscover_flay_artmind/shape_3",
+            "flag": "mod:lapisworks",
+            "type": "hexcasting:guide_visibility"
+          }
+        ],
+        "type": "modonomicon:and"
+      },
+      "id": "lapisworks:flay_artmind_entity3",
+      "input": "entity, vector",
+      "op_id": "lapisworks:flay_artmind3",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.alternative_summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "children": [
+          {
+            "advancement": "lapisworks:enlightened",
+            "flag": "mod:lapisworks",
+            "type": "hexcasting:guide_visibility"
+          },
+          {
+            "advancement": "lapisworks:rediscover_flay_artmind/shape_4",
+            "flag": "mod:lapisworks",
+            "type": "hexcasting:guide_visibility"
+          }
+        ],
+        "type": "modonomicon:and"
+      },
+      "id": "lapisworks:flay_artmind_entity4",
+      "input": "entity, vector",
+      "op_id": "lapisworks:flay_artmind4",
+      "output": "",
+      "text": "pages.lapisworks.great.flay_artmind.alternative_summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "entity_result",
+      "text": "pages.lapisworks.great.flay_artmind.unflay_villager",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

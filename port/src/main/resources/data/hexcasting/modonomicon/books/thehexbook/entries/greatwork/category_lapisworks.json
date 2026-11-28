@@ -1,0 +1,16 @@
+{
+  "category": "hexcasting:greatwork",
+  "category_to_open": "hexcasting:lapisworks",
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "icon": {
+    "id": "minecraft:lapis_lazuli"
+  },
+  "id": "hexcasting:greatwork/category_lapisworks",
+  "name": "categories.lapisworks.lapisworks",
+  "sort_number": 1,
+  "type": "modonomicon:category_link",
+  "x": 0,
+  "y": 0
+}

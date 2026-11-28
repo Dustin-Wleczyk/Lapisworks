@@ -1,0 +1,35 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:hexical",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "hexical:media_jar"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_interop/lapixical/condenser_interactions",
+  "load_condition": {
+    "mod_id": "hexical",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.interop.lapixical.condenser_interactions.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:hexical",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.interop.lapixical.condenser_interactions.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 20,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

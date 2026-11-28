@@ -1,0 +1,130 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "lapisworks:mind"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_imbuement/artificial_mind",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.imbuement_artmind.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "purpose",
+      "text": "pages.lapisworks.imbuement_artmind.whatwhyhow",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "villagers",
+      "text": "pages.lapisworks.imbuement_artmind.whatwhyhow2",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "craft",
+      "recipe_id_1": "lapisworks:base/mind",
+      "text": "pages.lapisworks.imbuement_artmind.recipe.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "donors",
+      "text": "pages.lapisworks.imbuement_artmind.howtouse",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "thought_sieve_explanation",
+      "text": "pages.lapisworks.imbuement_artmind.thought_sieve.detailed",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:thought_sieve",
+      "input": "vector",
+      "op_id": "lapisworks:thought_sieve",
+      "output": "",
+      "text": "pages.lapisworks.imbuement_artmind.thought_sieve.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:check_mind",
+      "input": "vector",
+      "op_id": "lapisworks:check_mind",
+      "output": "number",
+      "text": "pages.lapisworks.imbuement_artmind.check_mind.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:absorb_mind",
+      "input": "vector",
+      "op_id": "lapisworks:absorb_mind",
+      "output": "",
+      "text": "pages.lapisworks.imbuement_artmind.absorb_mind.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:opened_eyes",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "reflection",
+      "text": "pages.lapisworks.imbuement_artmind.reflection",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 5,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,45 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "lapisworks:amel_constructs/geode_dowser"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_imbuement/geode_dowser",
+  "name": "pages.lapisworks.imbuement.geode_dowser.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "item": {
+        "id": "lapisworks:amel_constructs/geode_dowser"
+      },
+      "text": "guide.lapisworks.imbuement.geode_dowser.0.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.lapisworks.imbuement.geode_dowser.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 10,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

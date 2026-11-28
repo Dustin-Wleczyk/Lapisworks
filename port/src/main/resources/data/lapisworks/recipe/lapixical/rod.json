@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " R ",
+    " C "
+  ],
+  "key": {
+    "A": "#lapisworks:amel",
+    "R": "hexcasting:charged_amethyst",
+    "C": "minecraft:lightning_rod"
+  },
+  "result": {
+    "id": "lapisworks:rod"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hexical"
+    }
+  ]
+}

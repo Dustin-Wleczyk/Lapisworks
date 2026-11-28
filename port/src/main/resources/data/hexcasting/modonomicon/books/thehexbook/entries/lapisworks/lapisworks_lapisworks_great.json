@@ -1,0 +1,148 @@
+{
+  "category": "hexcasting:lapisworks",
+  "condition": {
+    "advancement": "lapisworks:enlightened",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "lapisworks:amel3"
+  },
+  "id": "hexcasting:lapisworks/lapisworks_lapisworks_great",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.lapisworks_great.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.lapisworks_great.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.lapisworks.lapisworks_great.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:checkenchant",
+      "input": "guide.lapisworks.lapisworks_great.2.input",
+      "op_id": "lapisworks:checkenchant",
+      "output": "guide.lapisworks.lapisworks_great.2.output",
+      "text": "guide.lapisworks.lapisworks_great.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:disenchant",
+      "input": "guide.lapisworks.lapisworks_great.3.input",
+      "op_id": "lapisworks:disenchant",
+      "output": "",
+      "text": "guide.lapisworks.lapisworks_great.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:fireyfists",
+      "input": "guide.lapisworks.lapisworks_great.4.input",
+      "op_id": "lapisworks:fireyfists",
+      "output": "",
+      "text": "guide.lapisworks.lapisworks_great.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:lightningbending",
+      "input": "guide.lapisworks.lapisworks_great.5.input",
+      "op_id": "lapisworks:lightningbending",
+      "output": "",
+      "text": "guide.lapisworks.lapisworks_great.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "text": "guide.lapisworks.lapisworks_great.6.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:falldmgres",
+      "input": "guide.lapisworks.lapisworks_great.7.input",
+      "op_id": "lapisworks:falldmgres",
+      "output": "",
+      "text": "guide.lapisworks.lapisworks_great.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:longbreath",
+      "input": "guide.lapisworks.lapisworks_great.8.input",
+      "op_id": "lapisworks:longbreath",
+      "output": "",
+      "text": "guide.lapisworks.lapisworks_great.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:fireresist",
+      "input": "guide.lapisworks.lapisworks_great.9.input",
+      "op_id": "lapisworks:fireresist",
+      "output": "",
+      "text": "guide.lapisworks.lapisworks_great.9.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

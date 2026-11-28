@@ -1,0 +1,72 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:hexal",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "hexcasting:amethyst_dust"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_interop/lapisal/wispfeatures",
+  "load_condition": {
+    "mod_id": "hexal",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.interop.lapisal.wispfeatures.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:hexal",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.interop.lapisal.wispfeatures.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:hexal",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:gib_wisp_item",
+      "input": "guide.lapisworks.interop.lapisal.wispfeatures.1.input",
+      "op_id": "lapisworks:gib_wisp_item",
+      "output": "",
+      "text": "guide.lapisworks.interop.lapisal.wispfeatures.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:hexal",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:take_away_poor_baby_wisp_candy_like_evil_monster",
+      "input": "guide.lapisworks.interop.lapisal.wispfeatures.2.input",
+      "op_id": "lapisworks:take_away_poor_baby_wisp_candy_like_evil_monster",
+      "output": "",
+      "text": "guide.lapisworks.interop.lapisal.wispfeatures.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:hexal",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.lapisworks.interop.lapisal.wispfeatures.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 16,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

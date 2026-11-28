@@ -1,0 +1,6 @@
+{
+  "type": "lapisworks:amel_imbuement",
+  "normal": "minecraft:golden_sword",
+  "fullamel": "lapisworks:amel_constructs/gold_sword",
+  "cost": 32
+}

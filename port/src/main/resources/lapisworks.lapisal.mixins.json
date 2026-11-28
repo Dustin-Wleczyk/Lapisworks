@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "com.luxof.lapisworks.mixin.lapisal",
+  "plugin": "com.luxof.lapisworks.mixin.lapisal.LapisalMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["WispCarriedItem"],
+  "client": ["WispCarriedItemRenderer"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,102 @@
+{
+  "category": "hexcasting:lapisworks/imbuement/rituals",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/onetimeritual.png"
+  },
+  "id": "hexcasting:lapisworks/imbuement/rituals/lapisworks_imbuement/rituals/onetime",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.imbuement.rituals.onetime.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.imbuement.rituals.onetime.0.text",
+      "title": "",
+      "type": "hexcasting:formatted_text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:stop_be_me",
+      "input": "",
+      "op_id": "lapisworks:stop_be_me",
+      "output": "",
+      "text": "guide.lapisworks.imbuement.rituals.onetime.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:be_me",
+      "input": "",
+      "op_id": "lapisworks:be_me",
+      "output": "",
+      "text": "guide.lapisworks.imbuement.rituals.onetime.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:get_ritual_tuning",
+      "input": "",
+      "op_id": "lapisworks:get_ritual_tuning",
+      "output": "guide.lapisworks.imbuement.rituals.onetime.3.output",
+      "text": "guide.lapisworks.imbuement.rituals.onetime.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:tune_ritual",
+      "input": "guide.lapisworks.imbuement.rituals.onetime.4.input",
+      "op_id": "lapisworks:tune_ritual",
+      "output": "",
+      "text": "guide.lapisworks.imbuement.rituals.onetime.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "border": true,
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "images": [
+        "lapisworks:textures/entries/onetimeritualexample.png"
+      ],
+      "text": "guide.lapisworks.imbuement.rituals.onetime.5.text",
+      "title": "",
+      "type": "modonomicon:image"
+    }
+  ],
+  "sort_number": 1,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

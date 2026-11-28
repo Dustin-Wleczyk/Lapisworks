@@ -1,0 +1,35 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:rediscover_flay_artmind",
+    "flag": "mod:hexal",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "lapisworks:mind"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_interop/lapisal/makewisp",
+  "load_condition": {
+    "mod_id": "hexal",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.interop.lapisal.makewisp.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind",
+        "flag": "mod:hexal",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.interop.lapisal.makewisp.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 17,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

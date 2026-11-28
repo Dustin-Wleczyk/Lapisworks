@@ -1,0 +1,7 @@
+{
+  "cost": 10,
+  "fullamel": "lapisworks:staves/amel_staff",
+  "normal": "hexcasting:staff/jungle",
+  "partamel": "lapisworks:staves/incomplete/jungle",
+  "type": "lapisworks:amel_imbuement"
+}

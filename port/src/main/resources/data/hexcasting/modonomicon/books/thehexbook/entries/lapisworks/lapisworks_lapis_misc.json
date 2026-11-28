@@ -1,0 +1,89 @@
+{
+  "category": "hexcasting:lapisworks",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "lapisworks:amel4"
+  },
+  "id": "hexcasting:lapisworks/lapisworks_lapis_misc",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.lapisworks.misc.misc.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:hadamard",
+      "input": "guide.lapisworks.lapis_misc.0.input",
+      "op_id": "lapisworks:hadamard",
+      "output": "guide.lapisworks.lapis_misc.0.output",
+      "text": "guide.lapisworks.lapis_misc.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:robbie_exalt",
+      "input": "guide.lapisworks.lapis_misc.1.input",
+      "op_id": "lapisworks:robbie_exalt",
+      "output": "guide.lapisworks.lapis_misc.1.output",
+      "text": "guide.lapisworks.lapis_misc.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:thewhattropy",
+      "input": "guide.lapisworks.lapis_misc.2.input",
+      "op_id": "lapisworks:thewhattropy",
+      "output": "guide.lapisworks.lapis_misc.2.output",
+      "text": "guide.lapisworks.lapis_misc.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:min",
+      "input": "guide.lapisworks.lapis_misc.3.input",
+      "op_id": "lapisworks:min",
+      "output": "guide.lapisworks.lapis_misc.3.output",
+      "text": "guide.lapisworks.lapis_misc.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:max",
+      "input": "guide.lapisworks.lapis_misc.4.input",
+      "op_id": "lapisworks:max",
+      "output": "guide.lapisworks.lapis_misc.4.output",
+      "text": "guide.lapisworks.lapis_misc.4.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 11,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

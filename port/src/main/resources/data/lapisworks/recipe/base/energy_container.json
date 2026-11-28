@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["SDS", "GAG", "SSS"],
+  "key": {
+    "S": "hexcasting:slate",
+    "D": "minecraft:diamond",
+    "A": "#lapisworks:amel",
+    "G": "minecraft:glass"
+  },
+  "result": {"id": "lapisworks:energy_container"}
+}

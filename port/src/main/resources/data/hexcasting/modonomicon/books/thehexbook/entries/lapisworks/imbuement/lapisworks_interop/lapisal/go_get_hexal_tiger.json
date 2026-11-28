@@ -1,0 +1,62 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "children": [
+      {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      {
+        "child": {
+          "mod_id": "hexal",
+          "type": "modonomicon:mod_loaded"
+        },
+        "type": "modonomicon:not"
+      }
+    ],
+    "type": "modonomicon:and"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/question_mark.png"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_interop/lapisal/go_get_hexal_tiger",
+  "load_condition": {
+    "child": {
+      "mod_id": "hexal",
+      "type": "modonomicon:mod_loaded"
+    },
+    "type": "modonomicon:not"
+  },
+  "name": "pages.lapisworks.interop.lapisal.go_get_hexal_tiger.title",
+  "pages": [
+    {
+      "condition": {
+        "children": [
+          {
+            "advancement": "lapisworks:got_lapis",
+            "flag": "",
+            "type": "hexcasting:guide_visibility"
+          },
+          {
+            "child": {
+              "mod_id": "hexal",
+              "type": "modonomicon:mod_loaded"
+            },
+            "type": "modonomicon:not"
+          }
+        ],
+        "type": "modonomicon:and"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.interop.lapisal.go_get_hexal_tiger.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 51,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

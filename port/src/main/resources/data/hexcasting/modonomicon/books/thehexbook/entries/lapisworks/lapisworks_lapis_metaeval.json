@@ -1,0 +1,102 @@
+{
+  "category": "hexcasting:lapisworks",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/blueshulkerattempt.png"
+  },
+  "id": "hexcasting:lapisworks/lapisworks_lapis_metaeval",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.lapisworks.misc.metaeval.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:cubic_exalt",
+      "input": "guide.lapisworks.lapis_metaeval.0.input",
+      "op_id": "lapisworks:cubic_exalt",
+      "output": "guide.lapisworks.lapis_metaeval.0.output",
+      "text": "guide.lapisworks.lapis_metaeval.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:spherical_dstl",
+      "input": "guide.lapisworks.lapis_metaeval.1.input",
+      "op_id": "lapisworks:spherical_dstl",
+      "output": "guide.lapisworks.lapis_metaeval.1.output",
+      "text": "guide.lapisworks.lapis_metaeval.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:spherical_dstl_filled",
+      "input": "guide.lapisworks.lapis_metaeval.2.input",
+      "op_id": "lapisworks:spherical_dstl_filled",
+      "output": "guide.lapisworks.lapis_metaeval.2.output",
+      "text": "guide.lapisworks.lapis_metaeval.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:for_n_in_range",
+      "input": "guide.lapisworks.lapis_metaeval.3.input",
+      "op_id": "lapisworks:for_n_in_range",
+      "output": "guide.lapisworks.lapis_metaeval.3.output",
+      "text": "guide.lapisworks.lapis_metaeval.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:execute_many_times",
+      "input": "guide.lapisworks.lapis_metaeval.4.input",
+      "op_id": "lapisworks:execute_many_times",
+      "output": "",
+      "text": "guide.lapisworks.lapis_metaeval.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:the_cooler_halt",
+      "input": "guide.lapisworks.lapis_metaeval.5.input",
+      "op_id": "lapisworks:the_cooler_halt",
+      "output": "",
+      "text": "guide.lapisworks.lapis_metaeval.5.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 6,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

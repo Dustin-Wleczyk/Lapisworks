@@ -1,0 +1,113 @@
+{
+  "category": "hexcasting:lapisworks/great",
+  "condition": {
+    "advancement": "lapisworks:rediscover_hastenature",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/iranoutofideas.png"
+  },
+  "id": "hexcasting:lapisworks/great/lapisworks_great/hastenature",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.great.hastenature.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_hastenature",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lore",
+      "text": "pages.lapisworks.great.hastenature.lore",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_hastenature/shape_0",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:hastenature0",
+      "input": "vector, positive integer",
+      "op_id": "lapisworks:hastenature0",
+      "output": "",
+      "text": "pages.lapisworks.great.hastenature.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_hastenature/shape_1",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:hastenature1",
+      "input": "vector, positive integer",
+      "op_id": "lapisworks:hastenature1",
+      "output": "",
+      "text": "pages.lapisworks.great.hastenature.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_hastenature/shape_2",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:hastenature2",
+      "input": "vector, positive integer",
+      "op_id": "lapisworks:hastenature2",
+      "output": "",
+      "text": "pages.lapisworks.great.hastenature.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_hastenature/shape_3",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:hastenature3",
+      "input": "vector, positive integer",
+      "op_id": "lapisworks:hastenature3",
+      "output": "",
+      "text": "pages.lapisworks.great.hastenature.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_hastenature/shape_4",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:hastenature4",
+      "input": "vector, positive integer",
+      "op_id": "lapisworks:hastenature4",
+      "output": "",
+      "text": "pages.lapisworks.great.hastenature.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_hastenature/shape_5",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:hastenature5",
+      "input": "vector, positive integer",
+      "op_id": "lapisworks:hastenature5",
+      "output": "",
+      "text": "pages.lapisworks.great.hastenature.summary",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 4,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

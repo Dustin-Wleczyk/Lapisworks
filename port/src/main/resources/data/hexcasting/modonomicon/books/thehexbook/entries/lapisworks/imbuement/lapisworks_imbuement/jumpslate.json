@@ -1,0 +1,118 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:enlightened",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "lapisworks:amel_constructs/jumpslate/am1"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_imbuement/jumpslate",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.imbuement.jumpslate.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.imbuement.jumpslate.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "type": "modonomicon:empty"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.lapisworks.imbuement.jumpslate.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.lapisworks.imbuement.jumpslate.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "text": "guide.lapisworks.imbuement.jumpslate.4.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "border": false,
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "images": [
+        "lapisworks:textures/entries/slates.png"
+      ],
+      "text": "guide.lapisworks.imbuement.jumpslate.5.text",
+      "title": "",
+      "type": "modonomicon:image"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "text": "pages.lapisworks.imbuement.jumpslate.rebound_start",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "border": false,
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_7",
+      "images": [
+        "lapisworks:textures/entries/rebound.png"
+      ],
+      "text": "pages.lapisworks.imbuement.jumpslate.rebound_pic.desc",
+      "title": "",
+      "type": "modonomicon:image"
+    }
+  ],
+  "sort_number": 6,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

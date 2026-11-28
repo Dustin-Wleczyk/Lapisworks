@@ -1,0 +1,7 @@
+{
+  "parent": "lapisworks:block/chalk/5",
+  "textures": {
+    "chalk": "lapisworks:block/chalk/powered",
+    "particle": "lapisworks:block/chalk/powered"
+  }
+}

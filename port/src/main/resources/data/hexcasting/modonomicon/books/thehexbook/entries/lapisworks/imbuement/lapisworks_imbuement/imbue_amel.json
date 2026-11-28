@@ -1,0 +1,68 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "lapisworks:amel"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_imbuement/imbue_amel",
+  "name": "pages.lapisworks.imbuement_spell.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:imbue_amel",
+      "input": "guide.lapisworks.imbuement.imbue_amel.0.input",
+      "op_id": "lapisworks:imbue_amel",
+      "output": "",
+      "text": "guide.lapisworks.imbuement.imbue_amel.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.lapisworks.imbuement.imbue_amel.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "special_handlers",
+      "text": "guide.lapisworks.imbuement.imbue_amel.special_handlers",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:disimbue_amel",
+      "input": "",
+      "op_id": "lapisworks:disimbue_amel",
+      "output": "",
+      "text": "guide.lapisworks.imbuement.imbue_amel.2.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 1,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

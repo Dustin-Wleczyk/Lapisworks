@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "grant": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "lapisworks:rediscover_hastenature"
+}

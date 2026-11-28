@@ -1,0 +1,57 @@
+{
+  "category": "hexcasting:lapisworks",
+  "condition": {
+    "children": [
+      {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      {
+        "child": {
+          "advancement": "lapisworks:got_lapis",
+          "flag": "",
+          "type": "hexcasting:guide_visibility"
+        },
+        "type": "modonomicon:not"
+      }
+    ],
+    "type": "modonomicon:and"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "minecraft:target"
+  },
+  "id": "hexcasting:lapisworks/lapisworks_lapisworks_placeholder",
+  "name": "pages.lapisworks.lapisworks_placeholder.title",
+  "pages": [
+    {
+      "condition": {
+        "children": [
+          {
+            "advancement": "hexcasting:root",
+            "flag": "",
+            "type": "hexcasting:guide_visibility"
+          },
+          {
+            "child": {
+              "advancement": "lapisworks:got_lapis",
+              "flag": "",
+              "type": "hexcasting:guide_visibility"
+            },
+            "type": "modonomicon:not"
+          }
+        ],
+        "type": "modonomicon:and"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.lapisworks_placeholder.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

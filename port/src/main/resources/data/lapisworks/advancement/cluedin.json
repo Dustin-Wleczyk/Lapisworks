@@ -1,0 +1,23 @@
+{
+  "parent": "lapisworks:rediscover_flay_artmind",
+  "display": {
+    "icon": {
+      "id": "lapisworks:mind"
+    },
+    "title": {
+      "translate": "advancements.lapisworks.cluedin.name"
+    },
+    "description": {
+      "translate": "advancements.lapisworks.cluedin.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "grant": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

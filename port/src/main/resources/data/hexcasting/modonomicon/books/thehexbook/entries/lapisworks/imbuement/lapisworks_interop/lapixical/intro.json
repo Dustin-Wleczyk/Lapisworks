@@ -1,0 +1,35 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:hexical",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/question_mark.png"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_interop/lapixical/intro",
+  "load_condition": {
+    "mod_id": "hexical",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.interop.lapixical.intro.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:hexical",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.interop.lapixical.intro.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 53,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

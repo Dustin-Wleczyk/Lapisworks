@@ -1,0 +1,7 @@
+{
+  "cost": 10,
+  "fullamel": "lapisworks:staves/amel_staff",
+  "normal": "hexcasting:staff/mindsplice",
+  "partamel": "lapisworks:staves/incomplete/mindsplice",
+  "type": "lapisworks:amel_imbuement"
+}

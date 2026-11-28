@@ -1,0 +1,27 @@
+{
+  "pools": [
+    {
+      "entries": [
+        {
+          "name": "lapisworks:wizard_diaries",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "chance": 0.5,
+        "type": "minecraft:random_chance"
+      },
+      "entries": [
+        {
+          "name": "lapisworks:wizard_diaries",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "type": "minecraft:chest"
+}

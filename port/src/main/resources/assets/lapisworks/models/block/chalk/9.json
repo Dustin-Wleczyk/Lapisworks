@@ -1,0 +1,79 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "chalk": "lapisworks:block/chalk/unpowered",
+    "particle": "lapisworks:block/chalk/unpowered"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        0.02,
+        6
+      ],
+      "to": [
+        10,
+        0.02,
+        10
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "texture": "#chalk"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0.02,
+        0
+      ],
+      "to": [
+        16,
+        0.02,
+        6
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            8,
+            8,
+            16,
+            10.5
+          ],
+          "texture": "#chalk"
+        }
+      }
+    },
+    {
+      "from": [
+        10,
+        0.02,
+        0
+      ],
+      "to": [
+        16,
+        0.02,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            13,
+            8,
+            16,
+            16
+          ],
+          "texture": "#chalk"
+        }
+      }
+    }
+  ]
+}

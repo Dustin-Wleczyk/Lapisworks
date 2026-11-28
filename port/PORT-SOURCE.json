@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/Real-Luxof/Lapisworks.git",
+  "pinned_revision": "46d52aa7feba1559a61f779ee0ca0f7f5414f37b",
+  "original_notice_files": {
+    "LICENSE": "e784ab588e6e9a1dbd7e09e960f7861661d1cf8bc55fffbb974f78f8833f5c9d"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "lapisworks-1.5.8.6+26.3.1.dev.sha256-e91a78ef25cf.jar",
+  "reference_rc3_sha256": "e91a78ef25cf9ff5c195dfe7982ead43ed4d9612ddc45a5e294c4bebd94f17b1",
+  "upstream_author_attribution": "Luxof (2025)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

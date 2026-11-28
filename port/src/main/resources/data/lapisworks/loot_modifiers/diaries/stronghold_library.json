@@ -1,0 +1,8 @@
+{
+  "condition": {
+    "loot_table_id": "minecraft:chests/stronghold_library",
+    "type": "neoforge:loot_table_id"
+  },
+  "table": "lapisworks:diaries/library",
+  "type": "neoforge:add_table"
+}

@@ -1,0 +1,74 @@
+{
+  "category": "hexcasting:lapisworks",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/fire.png"
+  },
+  "id": "hexcasting:lapisworks/lapisworks_lapis_spells",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.lapisworks.misc.spells.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:conjure_color",
+      "input": "guide.lapisworks.lapis_spells.0.input",
+      "op_id": "lapisworks:conjure_color",
+      "output": "",
+      "text": "guide.lapisworks.lapis_spells.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.lapisworks.lapis_spells.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:erase_color",
+      "input": "guide.lapisworks.lapis_spells.2.input",
+      "op_id": "lapisworks:erase_color",
+      "output": "",
+      "text": "guide.lapisworks.lapis_spells.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:pull",
+      "input": "guide.lapisworks.lapis_spells.3.input",
+      "op_id": "lapisworks:pull",
+      "output": "",
+      "text": "guide.lapisworks.lapis_spells.3.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 10,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

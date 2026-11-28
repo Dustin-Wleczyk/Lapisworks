@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "lapisworks:hastenature0",
+    "lapisworks:hastenature1",
+    "lapisworks:hastenature2",
+    "lapisworks:hastenature3",
+    "lapisworks:hastenature4",
+    "lapisworks:hastenature5",
+    "lapisworks:quenched_indigo0",
+    "lapisworks:quenched_indigo1",
+    "lapisworks:quenched_indigo2",
+    "lapisworks:quenched_indigo3",
+    "lapisworks:quenched_indigo4",
+    "lapisworks:quenched_indigo5",
+    "lapisworks:create_enchsent0",
+    "lapisworks:create_enchsent1",
+    "lapisworks:create_enchsent2",
+    "lapisworks:create_enchsent3",
+    "lapisworks:create_enchsent4",
+    "lapisworks:create_enchsent5"
+  ]
+}

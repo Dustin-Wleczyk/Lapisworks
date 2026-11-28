@@ -1,0 +1,34 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "lapisworks:amel_constructs/enchbrewer"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_imbuement/enchbrewer",
+  "name": "pages.lapisworks.imbuement.enchbrewer.title",
+  "sort_number": 11,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0,
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "item": {
+        "id": "lapisworks:amel_constructs/enchbrewer"
+      },
+      "text": "pages.lapisworks.imbuement.enchbrewer.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    }
+  ]
+}

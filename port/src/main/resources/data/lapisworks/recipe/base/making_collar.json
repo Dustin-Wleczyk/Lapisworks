@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "LLL",
+    " A "
+  ],
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "L": "minecraft:leather",
+    "A": "#lapisworks:amel"
+  },
+  "result": {
+    "id": "lapisworks:collar"
+  }
+}

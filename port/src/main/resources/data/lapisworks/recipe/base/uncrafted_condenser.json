@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DAD",
+    "S S",
+    " S "
+  ],
+  "key": {
+    "D": "hexcasting:amethyst_dust",
+    "A": "#lapisworks:amel",
+    "S": "hexcasting:slate"
+  },
+  "result": {
+    "id": "lapisworks:uncrafted_condenser"
+  }
+}

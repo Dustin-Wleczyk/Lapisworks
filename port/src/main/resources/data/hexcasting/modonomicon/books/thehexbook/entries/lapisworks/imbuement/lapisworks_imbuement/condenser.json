@@ -1,0 +1,124 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:enlightened",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "lapisworks:media_condenser_unit"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_imbuement/condenser",
+  "name": "pages.lapisworks.imbuement.condenser.title",
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "id": "charged",
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "item": {
+        "id": "lapisworks:media_condenser_unit"
+      },
+      "text": "pages.lapisworks.imbuement.condenser.text",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "base",
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "recipe_id_1": "lapisworks:base/uncrafted_condenser",
+      "text": "pages.lapisworks.imbuement.condenser.recipe.desc",
+      "title": ""
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "lapisworks:deposit",
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "op_id": "lapisworks:deposit",
+      "input": "vec, num",
+      "output": "",
+      "text": "guide.lapisworks.condenser.deposit"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "lapisworks:withdraw",
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "op_id": "lapisworks:withdraw",
+      "input": "vec, num",
+      "output": "",
+      "text": "guide.lapisworks.condenser.withdraw"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "lapisworks:get_mdia",
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "op_id": "lapisworks:get_mdia",
+      "input": "vec",
+      "output": "num",
+      "text": "guide.lapisworks.condenser.get_mdia"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "lapisworks:phiangle",
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "op_id": "lapisworks:phiangle",
+      "input": "vec, vec",
+      "output": "",
+      "text": "guide.lapisworks.condenser.phiangle"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "lapisworks:dephiangle",
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "op_id": "lapisworks:dephiangle",
+      "input": "vec, vec",
+      "output": "",
+      "text": "guide.lapisworks.condenser.dephiangle"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "lapisworks:get_linkable_links",
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "op_id": "lapisworks:get_linkable_links",
+      "input": "vec",
+      "output": "[vec]",
+      "text": "guide.lapisworks.condenser.get_linkable_links"
+    }
+  ],
+  "sort_number": 9,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

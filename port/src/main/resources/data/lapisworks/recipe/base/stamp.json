@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hexcasting:charged_amethyst",
+    "hexcasting:slate",
+    "hexcasting:amethyst_dust"
+  ],
+  "result": {
+    "count": 1,
+    "id": "lapisworks:amethyst_stamp"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "be_enlightened_and_be_a_lapisworker_and_rediscover_imbue_mind": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "lapisworks:enlightened": true,
+                "lapisworks:rediscover_flay_artmind": true
+              }
+            }
+          },
+          "type": "minecraft:entity_properties"
+        }
+      }
+    }
+  }
+}

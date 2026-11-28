@@ -1,0 +1,69 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "lapisworks:staves/amel_ring2"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_imbuement/casting_rings",
+  "name": "pages.lapisworks.imbuement_rings.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.imbuement.casting_rings.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.lapisworks.imbuement.casting_rings.1.text",
+      "title": "",
+      "type": "hexcasting:formatted_text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "recipe_id_1": "lapisworks:base/ring",
+      "text": "guide.lapisworks.imbuement.casting_rings.2.text",
+      "title1": "guide.lapisworks.imbuement.casting_rings.2.title",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "border": false,
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "images": [
+        "lapisworks:textures/entries/bookpic.png"
+      ],
+      "text": "guide.lapisworks.imbuement.casting_rings.3.text",
+      "title": "",
+      "type": "modonomicon:image"
+    }
+  ],
+  "sort_number": 2,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

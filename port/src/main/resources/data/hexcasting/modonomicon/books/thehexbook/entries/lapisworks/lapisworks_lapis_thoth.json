@@ -1,0 +1,87 @@
+{
+  "category": "hexcasting:lapisworks",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/lmao.png"
+  },
+  "id": "hexcasting:lapisworks/lapisworks_lapis_thoth",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.lapisworks.misc.thoth.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.lapis_thoth.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:get_datum",
+      "input": "",
+      "op_id": "lapisworks:get_datum",
+      "output": "guide.lapisworks.lapis_thoth.1.output",
+      "text": "guide.lapisworks.lapis_thoth.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:set_datum",
+      "input": "guide.lapisworks.lapis_thoth.2.input",
+      "op_id": "lapisworks:set_datum",
+      "output": "",
+      "text": "guide.lapisworks.lapis_thoth.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:get_thoth_hex",
+      "input": "",
+      "op_id": "lapisworks:get_thoth_hex",
+      "output": "guide.lapisworks.lapis_thoth.3.output",
+      "text": "guide.lapisworks.lapis_thoth.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:set_thoth_hex",
+      "input": "guide.lapisworks.lapis_thoth.4.input",
+      "op_id": "lapisworks:set_thoth_hex",
+      "output": "",
+      "text": "guide.lapisworks.lapis_thoth.4.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 7,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

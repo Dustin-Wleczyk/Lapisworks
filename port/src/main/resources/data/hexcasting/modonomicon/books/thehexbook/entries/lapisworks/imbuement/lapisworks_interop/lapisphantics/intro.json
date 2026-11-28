@@ -1,0 +1,35 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:hierophantics",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/question_mark.png"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_interop/lapisphantics/intro",
+  "load_condition": {
+    "mod_id": "hierophantics",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.interop.lapisphantics.intro.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.interop.lapisphantics.intro.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 52,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

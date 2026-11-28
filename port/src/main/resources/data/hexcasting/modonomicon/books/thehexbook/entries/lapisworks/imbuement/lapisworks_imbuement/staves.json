@@ -1,0 +1,75 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "lapisworks:staves/incomplete/oak"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_imbuement/staves",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.imbuement_staves.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.imbuement.staves.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "border": false,
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "images": [
+        "lapisworks:textures/entries/staves.png"
+      ],
+      "text": "guide.lapisworks.imbuement.staves.1.text",
+      "title": "guide.lapisworks.imbuement.staves.1.title",
+      "type": "modonomicon:image"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.lapisworks.imbuement.staves.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "item": {
+        "id": "lapisworks:staves/amel_staff"
+      },
+      "text": "guide.lapisworks.imbuement.staves.3.text",
+      "title": "guide.lapisworks.imbuement.staves.3.title",
+      "type": "modonomicon:spotlight"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

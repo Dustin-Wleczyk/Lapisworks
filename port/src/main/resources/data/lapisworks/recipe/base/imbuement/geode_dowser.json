@@ -1,0 +1,6 @@
+{
+  "type": "lapisworks:amel_imbuement",
+  "normal": "minecraft:compass",
+  "fullamel": "lapisworks:amel_constructs/geode_dowser",
+  "cost": 10
+}

@@ -1,0 +1,38 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:enlightened",
+    "flag": "mod:hexical",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "lapisworks:amel_constructs/holder"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_interop/lapixical/holder",
+  "load_condition": {
+    "mod_id": "hexical",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.interop.lapixical.holder.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:hexical",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "item": {
+        "id": "lapisworks:amel_constructs/holder"
+      },
+      "text": "guide.lapisworks.interop.lapixical.holder.0.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    }
+  ],
+  "sort_number": 21,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,185 @@
+{
+  "category": "hexcasting:lapisworks/great",
+  "condition": {
+    "advancement": "lapisworks:rediscover_enchsent",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/3dblock.png"
+  },
+  "id": "hexcasting:lapisworks/great/lapisworks_great/enchsent",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.great_enchsent.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lore",
+      "text": "pages.lapisworks.great.enchsent_lore",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent/shape_0",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:create_enchsent0",
+      "input": "vector, number",
+      "op_id": "lapisworks:create_enchsent0",
+      "output": "",
+      "text": "pages.lapisworks.great.create_enchsent.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent/shape_1",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:create_enchsent1",
+      "input": "vector, number",
+      "op_id": "lapisworks:create_enchsent1",
+      "output": "",
+      "text": "pages.lapisworks.great.create_enchsent.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent/shape_2",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:create_enchsent2",
+      "input": "vector, number",
+      "op_id": "lapisworks:create_enchsent2",
+      "output": "",
+      "text": "pages.lapisworks.great.create_enchsent.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent/shape_3",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:create_enchsent3",
+      "input": "vector, number",
+      "op_id": "lapisworks:create_enchsent3",
+      "output": "",
+      "text": "pages.lapisworks.great.create_enchsent.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent/shape_4",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:create_enchsent4",
+      "input": "vector, number",
+      "op_id": "lapisworks:create_enchsent4",
+      "output": "",
+      "text": "pages.lapisworks.great.create_enchsent.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent/shape_5",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:create_enchsent5",
+      "input": "vector, number",
+      "op_id": "lapisworks:create_enchsent5",
+      "output": "",
+      "text": "pages.lapisworks.great.create_enchsent.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "radius",
+      "text": "pages.lapisworks.great.create_enchsent.wat",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "tether",
+      "text": "pages.lapisworks.great.create_enchsent.detail",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "origin",
+      "text": "pages.lapisworks.great.create_enchsent.lore",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:banish_my_enchsent",
+      "input": "",
+      "op_id": "lapisworks:banish_my_enchsent",
+      "output": "",
+      "text": "pages.lapisworks.great.banish_my_enchsent.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:banish_other_enchsent",
+      "input": "vector",
+      "op_id": "lapisworks:banish_other_enchsent",
+      "output": "",
+      "text": "pages.lapisworks.great.banish_other_enchsent.summary",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_enchsent",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:find_my_enchsent",
+      "input": "",
+      "op_id": "lapisworks:find_my_enchsent",
+      "output": "vector | null",
+      "text": "pages.lapisworks.great.find_my_enchsent.summary",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 2,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,68 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:enlightened",
+    "flag": "mod:hexal",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/lapisal.png"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_interop/lapisal/openslipway",
+  "load_condition": {
+    "mod_id": "hexal",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.interop.lapisal.openslipway.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened",
+        "flag": "mod:hexal",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.interop.lapisal.openslipway.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:rediscover_flay_artmind",
+        "flag": "mod:hexal",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.lapisworks.interop.lapisal.openslipway.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:cluedin",
+        "flag": "mod:hexal",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.lapisworks.interop.lapisal.openslipway.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:cluedin",
+        "flag": "mod:hexal",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.lapisworks.interop.lapisal.openslipway.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 18,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,99 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "lapisworks:amel_constructs/diamond_sword"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_imbuement/swords",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.imbuement_swords.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.imbuement_swords.intro",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.lapisworks.imbuement_swords.diamond.desc",
+      "title": "pages.lapisworks.imbuement_swords.diamond.title",
+      "type": "modonomicon:spotlight",
+      "item": {
+        "id": "lapisworks:amel_constructs/diamond_sword"
+      }
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.lapisworks.imbuement_swords.iron.desc",
+      "title": "pages.lapisworks.imbuement_swords.iron.title",
+      "type": "modonomicon:spotlight",
+      "item": {
+        "id": "lapisworks:amel_constructs/iron_sword"
+      }
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.lapisworks.imbuement_swords.iron.desc2",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "text": "guide.lapisworks.imbuement_swords.iron.desc3",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "text": "guide.lapisworks.imbuement_swords.gold.desc",
+      "title": "pages.lapisworks.imbuement_swords.gold.title",
+      "type": "modonomicon:spotlight",
+      "item": {
+        "id": "lapisworks:amel_constructs/gold_sword"
+      }
+    }
+  ],
+  "sort_number": 4,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

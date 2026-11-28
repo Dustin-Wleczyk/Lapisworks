@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "lapisworks:item/collar_with_model",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": 10511680
+      },
+      {
+        "type": "minecraft:dye",
+        "default": 8868918
+      }
+    ]
+  }
+}

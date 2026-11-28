@@ -1,0 +1,87 @@
+{
+  "category": "hexcasting:lapisworks",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/quill.png"
+  },
+  "id": "hexcasting:lapisworks/lapisworks_lapis_rw",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.lapisworks.misc.rw.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.lapis_rw.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:read_spechand",
+      "input": "guide.lapisworks.lapis_rw.1.input",
+      "op_id": "lapisworks:read_spechand",
+      "output": "guide.lapisworks.lapis_rw.1.output",
+      "text": "guide.lapisworks.lapis_rw.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:readable_spechand",
+      "input": "guide.lapisworks.lapis_rw.2.input",
+      "op_id": "lapisworks:readable_spechand",
+      "output": "guide.lapisworks.lapis_rw.2.output",
+      "text": "guide.lapisworks.lapis_rw.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:write_spechand",
+      "input": "guide.lapisworks.lapis_rw.3.input",
+      "op_id": "lapisworks:write_spechand",
+      "output": "",
+      "text": "guide.lapisworks.lapis_rw.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:writable_spechand",
+      "input": "guide.lapisworks.lapis_rw.4.input",
+      "op_id": "lapisworks:writable_spechand",
+      "output": "guide.lapisworks.lapis_rw.4.output",
+      "text": "guide.lapisworks.lapis_rw.4.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 9,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

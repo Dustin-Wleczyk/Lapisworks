@@ -1,0 +1,12 @@
+{
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "description": "guide.lapisworks.lapisworks.imbuement.rituals.0.category_description",
+  "display_mode": "index",
+  "icon": {
+    "id": "lapisworks:chalk"
+  },
+  "name": "categories.lapisworks.lapisworks.imbuement.rituals.title",
+  "sort_number": 0
+}

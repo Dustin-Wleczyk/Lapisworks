@@ -1,0 +1,8 @@
+{
+  "condition": {
+    "loot_table_id": "minecraft:chests/stronghold_corridor",
+    "type": "neoforge:loot_table_id"
+  },
+  "table": "lapisworks:diaries/medium",
+  "type": "neoforge:add_table"
+}

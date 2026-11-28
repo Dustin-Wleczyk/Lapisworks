@@ -1,0 +1,282 @@
+{
+  "category": "hexcasting:lapisworks/imbuement",
+  "condition": {
+    "advancement": "lapisworks:enlightened_with_flay_artmind",
+    "flag": "mod:hierophantics",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "lapisworks:chariotmind"
+  },
+  "id": "hexcasting:lapisworks/imbuement/lapisworks_interop/lapisphantics/amalgamations",
+  "load_condition": {
+    "mod_id": "hierophantics",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.interop.lapisphantics.amalgamations.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "associated_items": [
+        {
+          "id": "lapisworks:chariotmind"
+        }
+      ],
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe": "lapisworks:lapisphantics/brainsweep/fisherman_plus_simp",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.1.text",
+      "type": "hexcasting:brainsweep"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "recipe": "lapisworks:lapisphantics/brainsweep/stupid_fisherman_plus_simp",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.2.text",
+      "type": "hexcasting:brainsweep"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.4.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:get_amalgamation",
+      "input": "guide.lapisworks.interop.lapisphantics.amalgamations.5.input",
+      "op_id": "lapisworks:get_amalgamation",
+      "output": "guide.lapisworks.interop.lapisphantics.amalgamations.5.output",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:get_amalgam_greater",
+      "input": "guide.lapisworks.interop.lapisphantics.amalgamations.6.input",
+      "op_id": "lapisworks:get_amalgam_greater",
+      "output": "guide.lapisworks.interop.lapisphantics.amalgamations.6.output",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_7",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.7.text",
+      "title": "guide.lapisworks.interop.lapisphantics.amalgamations.7.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:get_amalgam_notiflevel",
+      "input": "guide.lapisworks.interop.lapisphantics.amalgamations.8.input",
+      "op_id": "lapisworks:get_amalgam_notiflevel",
+      "output": "guide.lapisworks.interop.lapisphantics.amalgamations.8.output",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:set_amalgam_notiflevel",
+      "input": "guide.lapisworks.interop.lapisphantics.amalgamations.9.input",
+      "op_id": "lapisworks:set_amalgam_notiflevel",
+      "output": "guide.lapisworks.interop.lapisphantics.amalgamations.9.output",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_10",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.10.text",
+      "title": "guide.lapisworks.interop.lapisphantics.amalgamations.10.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:get_amalgam_range",
+      "input": "guide.lapisworks.interop.lapisphantics.amalgamations.11.input",
+      "op_id": "lapisworks:get_amalgam_range",
+      "output": "guide.lapisworks.interop.lapisphantics.amalgamations.11.output",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.11.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:set_amalgam_range",
+      "input": "guide.lapisworks.interop.lapisphantics.amalgamations.12.input",
+      "op_id": "lapisworks:set_amalgam_range",
+      "output": "guide.lapisworks.interop.lapisphantics.amalgamations.12.output",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.12.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_13",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.13.text",
+      "title": "guide.lapisworks.interop.lapisphantics.amalgamations.13.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:get_self_amalgams_num",
+      "input": "",
+      "op_id": "lapisworks:get_self_amalgams_num",
+      "output": "guide.lapisworks.interop.lapisphantics.amalgamations.14.output",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.14.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:remove_self_amalgam",
+      "input": "guide.lapisworks.interop.lapisphantics.amalgamations.15.input",
+      "op_id": "lapisworks:remove_self_amalgam",
+      "output": "",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.15.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_16",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.16.text",
+      "title": "guide.lapisworks.interop.lapisphantics.amalgamations.16.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:get_amalgam_err",
+      "input": "guide.lapisworks.interop.lapisphantics.amalgamations.17.input",
+      "op_id": "lapisworks:get_amalgam_err",
+      "output": "guide.lapisworks.interop.lapisphantics.amalgamations.17.output",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.17.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:get_amalgam_hex",
+      "input": "guide.lapisworks.interop.lapisphantics.amalgamations.18.input",
+      "op_id": "lapisworks:get_amalgam_hex",
+      "output": "guide.lapisworks.interop.lapisphantics.amalgamations.18.output",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.18.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "lapisworks:set_amalgam_hex",
+      "input": "guide.lapisworks.interop.lapisphantics.amalgamations.19.input",
+      "op_id": "lapisworks:set_amalgam_hex",
+      "output": "guide.lapisworks.interop.lapisphantics.amalgamations.19.output",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.19.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:enlightened_with_flay_artmind",
+        "flag": "mod:hierophantics",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_20",
+      "text": "guide.lapisworks.interop.lapisphantics.amalgamations.20.text",
+      "title": "guide.lapisworks.interop.lapisphantics.amalgamations.20.title",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 15,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

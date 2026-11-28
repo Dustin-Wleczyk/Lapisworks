@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "ATA",
+    "AAA"
+  ],
+  "key": {
+    "G": "minecraft:gold_nugget",
+    "A": "#lapisworks:amel",
+    "T": "minecraft:totem_of_undying"
+  },
+  "result": {
+    "id": "lapisworks:totem_necklace",
+    "components": {
+      "minecraft:damage": 2
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "category": "hexcasting:lapisworks/imbuement/rituals",
+  "condition": {
+    "advancement": "lapisworks:got_lapis",
+    "flag": "mod:lapisworks",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "texture": "lapisworks:textures/entries/multiuserituals.png"
+  },
+  "id": "hexcasting:lapisworks/imbuement/rituals/lapisworks_imbuement/rituals/multiuse",
+  "load_condition": {
+    "mod_id": "lapisworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "pages.lapisworks.imbuement.rituals.multiuse.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.lapisworks.imbuement.rituals.multiuse.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe_id_1": "lapisworks:base/ritus",
+      "text": "guide.lapisworks.imbuement.rituals.multiuse.1.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.lapisworks.imbuement.rituals.multiuse.2.text",
+      "title": "",
+      "type": "hexcasting:formatted_text"
+    },
+    {
+      "border": true,
+      "condition": {
+        "advancement": "lapisworks:got_lapis",
+        "flag": "mod:lapisworks",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "images": [
+        "lapisworks:textures/entries/multiuseritualexample.png"
+      ],
+      "text": "guide.lapisworks.imbuement.rituals.multiuse.3.text",
+      "title": "",
+      "type": "modonomicon:image"
+    }
+  ],
+  "sort_number": 2,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

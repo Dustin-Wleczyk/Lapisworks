@@ -1,0 +1,12 @@
+{
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "description": "guide.lapisworks.lapisworks.imbuement.0.category_description",
+  "display_mode": "index",
+  "icon": {
+    "id": "lapisworks:amel"
+  },
+  "name": "categories.lapisworks.lapisworks.imbuement",
+  "sort_number": 0
+}
