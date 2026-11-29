@@ -14,3 +14,7 @@ dependencies {
     compileOnly files(new File(providers.gradleProperty('hexLocalMaven').get(), 'build-only/emi-port-forward-2.0.2+26.3+neoforge.jar'))
     compileOnly('top.theillusivec4.curios:curios-neoforge:17.0.0-beta.3+26.3:api') { transitive = false }
 }
+
+dependencies {
+    acceptanceCompileOnly 'com.klikli_dev:modonomicon-26.3-neoforge:2.23.1'
+}

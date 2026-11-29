@@ -1,9 +1,9 @@
 [
   {
-    "coordinate": "org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41",
-    "path": "org/hexcasting/addons/fixture/hexal/0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41/hexal-0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41.jar",
+    "coordinate": "org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.r34.568681200796",
+    "path": "org/hexcasting/addons/fixture/hexal/0.3.1+26.3.1.r34.568681200796/hexal-0.3.1+26.3.1.r34.568681200796.jar",
     "runtimeName": "hexal-0.3.1+26.3.1.jar",
-    "sha256": "4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41",
+    "sha256": "568681200796bc2a7eb120f59e48745a5f966120b8f9268e5eb5c75f929b2704",
     "scope": "lapisworks-runtime",
     "runtimeFlag": "hexAcceptanceHexal"
   }

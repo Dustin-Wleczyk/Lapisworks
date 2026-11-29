@@ -3,7 +3,7 @@
   "package": "com.luxof.lapisworks.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixinextras": {"minVersion": "0.5.5"},
-  "mixins": ["JumpSlateDiscovery", "SimpleImpetusDrawings", "SimpleImpetusTempo", "JackVillagerProfessions", "LegacyEnchantedSentinel", "CraftMediaCondenser", "AmelEnchantedBookAnvil", "AmelBookEnchantments", "AmelSwordRepair", "TotemNecklaceProtection", "NecklaceDrawings", "CollarFlightEffects", "CollarInvisibility", "CircleHolderHandsMixin", "ChalkPlacement", "GreatBodyEnchantmentEffects", "LegacyBodilyEnhancements", "WornCastingRingAccess"],
+  "mixins": ["JumpSlateDiscovery", "SimpleImpetusDrawings", "SimpleImpetusTempo", "JackVillagerProfessions", "LegacyEnchantedSentinel", "CraftMediaCondenser", "AmelEnchantedBookAnvil", "AmelBookEnchantments", "AmelSwordRepair", "TotemNecklaceProtection", "CollarFlightEffects", "CollarInvisibility", "CircleHolderHandsMixin", "ChalkPlacement", "GreatBodyEnchantmentEffects", "LegacyBodilyEnhancements", "WornCastingRingAccess"],
   "client": ["CollarWorldSpirals", "WornCastingRingGrid"],
   "injectors": { "defaultRequire": 1 }
 }
