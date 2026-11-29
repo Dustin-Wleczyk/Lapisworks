@@ -32,8 +32,8 @@ object NecklaceActions {
     }
 
     init {
-        register("read_necklace", "waaqqqqqe", Read)
-        register("write_necklace", "wadeeeeeq", Write)
+        register("read_necklace", "waaqqqqqeww", Read)
+        register("write_necklace", "wadeeeeeqww", Write)
         register("readable_necklace", "wwaaqqqqqew", Check(false))
         register("writeable_necklace", "wwadeeeeeqw", Check(true))
     }

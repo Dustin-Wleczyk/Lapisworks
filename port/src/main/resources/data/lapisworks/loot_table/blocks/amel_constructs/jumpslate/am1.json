@@ -1,18 +1,16 @@
 {
   "pools": [
     {
-      "conditions": [
-        {
-          "condition": "minecraft:survives_explosion"
-        }
-      ],
       "entries": [
         {
           "name": "lapisworks:amel_constructs/jumpslate/am1",
           "type": "minecraft:item"
         }
       ],
-      "rolls": 1
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
     }
   ],
   "type": "minecraft:block"
