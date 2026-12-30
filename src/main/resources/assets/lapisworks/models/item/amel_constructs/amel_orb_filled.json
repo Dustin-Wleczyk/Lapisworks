@@ -1,7 +1,0 @@
-{
-    "parent": "item/generated",
-    "textures": {
-        "layer0": "lapisworks:item/amel_orb_empty",
-        "layer1": "hextended:item/orb/0_orb_filled_overlay"
-    }
-}

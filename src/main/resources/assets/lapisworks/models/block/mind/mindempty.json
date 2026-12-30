@@ -1,6 +1,7 @@
 {
+	"render_type": "minecraft:translucent",
 	"credit": "Made with Blockbench, yes I know this is cursed",
-	"parent": "block/block",
+	"parent": "minecraft:block/block",
 	"textures": {
 		"0": "lapisworks:block/mind/glass",
 		"1": "lapisworks:block/mind/pillar",

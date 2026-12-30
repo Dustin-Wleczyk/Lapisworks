@@ -1,5 +1,7 @@
 {
-    "variants": {
-        "": { "model": "hexal:block/empty" }
+  "variants": {
+    "": {
+      "model": "minecraft:block/air"
     }
+  }
 }

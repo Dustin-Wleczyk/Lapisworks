@@ -1,7 +1,0 @@
-{
-  "name": "categories.lapisworks.lapisworks.interop.lapisal.title",
-  "icon": "lapisworks:textures/entries/lapisal.png",
-  "description": "categories.lapisworks.lapisworks.interop.lapisal.desc",
-  "parent": "hexcasting:lapisworks/interop",
-  "sortnum": 1
-}

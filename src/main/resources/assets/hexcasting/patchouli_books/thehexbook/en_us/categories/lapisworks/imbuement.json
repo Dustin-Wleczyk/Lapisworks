@@ -1,7 +1,0 @@
-{
-  "name": "categories.lapisworks.lapisworks.imbuement",
-  "icon": "lapisworks:staves/amel_staff",
-  "description": "categories.lapisworks.lapisworks.imbuement.desc",
-  "parent": "hexcasting:lapisworks",
-  "sortnum": 0
-}

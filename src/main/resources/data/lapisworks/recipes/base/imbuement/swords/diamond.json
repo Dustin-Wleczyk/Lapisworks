@@ -1,8 +1,0 @@
-{
-    "type": "lapisworks:amel_imbuement",
-    "normal": {
-        "item": "minecraft:diamond_sword"
-    },
-    "fullamel": "lapisworks:amel_constructs/diamond_sword",
-    "cost": 32
-}

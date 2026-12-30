@@ -1,117 +1,54 @@
 package com.luxof.lapisworks.recipes;
 
-import com.luxof.lapisworks.collar.LapisCollarAddition;
-import com.luxof.lapisworks.collar.LapisCollarAdditions;
+import com.luxof.lapisworks.Lapisworks;
+import com.luxof.lapisworks.items.Collar;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.crafting.CraftingBookCategory;
+import net.minecraft.world.item.crafting.CraftingInput;
+import net.minecraft.world.item.crafting.CustomRecipe;
+import net.minecraft.world.item.crafting.RecipeSerializer;
+import net.minecraft.world.level.Level;
 
-import static com.luxof.lapisworks.init.ModItems.COLLAR;
-
+import java.util.LinkedHashSet;
 import java.util.List;
 
-import net.minecraft.inventory.RecipeInputInventory;
-import net.minecraft.item.ItemStack;
-import net.minecraft.recipe.RecipeSerializer;
-import net.minecraft.recipe.SpecialCraftingRecipe;
-import net.minecraft.recipe.book.CraftingRecipeCategory;
-import net.minecraft.registry.DynamicRegistryManager;
-import net.minecraft.util.Identifier;
-import net.minecraft.world.World;
+public final class CollarCombinationRecipe extends CustomRecipe {
+    public static final RecipeSerializer<CollarCombinationRecipe> SERIALIZER = new RecipeSerializer<>(
+            CraftingBookCategory.CODEC.optionalFieldOf("category", CraftingBookCategory.MISC)
+                    .xmap(CollarCombinationRecipe::new, CollarCombinationRecipe::category),
+            CraftingBookCategory.STREAM_CODEC.map(CollarCombinationRecipe::new, CollarCombinationRecipe::category).cast());
 
-public class CollarCombinationRecipe extends SpecialCraftingRecipe {
+    private final CraftingBookCategory category;
 
-    public CollarCombinationRecipe(Identifier id) {
-        super(id, CraftingRecipeCategory.MISC);
+    private CollarCombinationRecipe(CraftingBookCategory category) {
+        this.category = category;
+    }
+
+    @Override public CraftingBookCategory category() { return category; }
+    @Override public RecipeSerializer<CollarCombinationRecipe> getSerializer() { return SERIALIZER; }
+
+    @Override
+    public boolean matches(CraftingInput input, Level level) {
+        return !assemble(input).isEmpty();
     }
 
     @Override
-    public ItemStack craft(RecipeInputInventory inventory, DynamicRegistryManager registryManager) {
-        ItemStack start = null;
-        ItemStack base = null;
-
-        for (ItemStack stack : inventory.getInputStacks()) {
-            if (!stack.isOf(COLLAR)) continue;
-            if (base == null) {
-                start = stack;
-                base = stack;
-            } else
-                return ItemStack.EMPTY;
+    public ItemStack assemble(CraftingInput input) {
+        ItemStack collar = ItemStack.EMPTY;
+        for (var stack : input.items()) {
+            if (!stack.is(Lapisworks.COLLAR.get())) continue;
+            if (!collar.isEmpty()) return ItemStack.EMPTY;
+            collar = stack;
         }
-
-        if (base == null) return ItemStack.EMPTY;
-
-        List<Identifier> existingAdditions = COLLAR.getAdditions(base);
-
-        for (ItemStack stack : inventory.getInputStacks()) {
-            if (stack.isEmpty() || stack.isOf(COLLAR)) continue;
-
-            Identifier additionId = null;
-            LapisCollarAddition addition = null;
-
-            for (var entry : LapisCollarAdditions.getAll().entrySet()) {
-                Identifier id = entry.getKey();
-                LapisCollarAddition testAddy = entry.getValue();
-                if (
-                    !testAddy.testItem(stack.getItem()) || !testAddy.canAdd(base, existingAdditions, id)
-                ) continue;
-
-                additionId = entry.getKey();
-                addition = entry.getValue();
-                break;
-            }
-
-            if (additionId == null || addition == null || existingAdditions.contains(additionId))
-                return ItemStack.EMPTY;
-
-            base = addition.craft(base, existingAdditions, stack, additionId);
-            existingAdditions = COLLAR.getAdditions(base);
+        if (collar.isEmpty() || input.ingredientCount() < 2) return ItemStack.EMPTY;
+        var additions = new LinkedHashSet<>(Collar.additions(collar));
+        for (var stack : input.items()) {
+            if (stack.isEmpty() || stack.is(Lapisworks.COLLAR.get())) continue;
+            var addition = Collar.additionFor(stack);
+            if (addition == null || !additions.add(addition)) return ItemStack.EMPTY;
         }
-
-        return start == base ? ItemStack.EMPTY : base;
-    }
-
-    @Override
-    public boolean matches(RecipeInputInventory inventory, World world) {
-        ItemStack base = null;
-        List<Identifier> existingAdditions = null;
-
-        for (ItemStack stack : inventory.getInputStacks()) {
-            if (!stack.isOf(COLLAR)) continue;
-            if (base == null) {
-                base = stack;
-                existingAdditions = COLLAR.getAdditions(stack);
-            } else
-                return false;
-        }
-        if (base == null) return false;
-
-        boolean allAdditionsValid = true;
-        for (ItemStack stack : inventory.getInputStacks()) {
-
-            if (stack.isEmpty() || stack.isOf(COLLAR)) continue;
-
-            boolean additionFound = false;
-            for (var entry : LapisCollarAdditions.getAll().entrySet()) {
-                Identifier id = entry.getKey();
-                LapisCollarAddition addition = entry.getValue();
-
-                additionFound = addition.testItem(stack.getItem())
-                    && addition.canAdd(base, existingAdditions, id);
-
-                if (additionFound) break;
-            }
-            allAdditionsValid = allAdditionsValid & additionFound;
-
-            if (!additionFound) break;
-        }
-
-        return allAdditionsValid;
-    }
-
-    @Override
-    public RecipeSerializer<?> getSerializer() {
-        return CollarCombinationRecipeSerializer.INSTANCE;
-    }
-    @Override
-    public boolean fits(int width, int height) {
-        return true;
+        var result = collar.copyWithCount(1);
+        result.set(Lapisworks.COLLAR_ADDITIONS.get(), List.copyOf(additions));
+        return result;
     }
 }

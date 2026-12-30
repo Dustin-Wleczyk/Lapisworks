@@ -1,61 +1,39 @@
 package com.luxof.lapisworks.interop.hierophantics.blocks;
 
-import com.luxof.lapisworks.init.ModBlocks;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.world.item.context.BlockPlaceContext;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.EntityBlock;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.BooleanProperty;
+import net.minecraft.world.level.block.state.properties.EnumProperty;
 
-import net.minecraft.block.Block;
-import net.minecraft.block.BlockRenderType;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.BlockWithEntity;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.item.ItemPlacementContext;
-import net.minecraft.state.StateManager;
-import net.minecraft.state.property.BooleanProperty;
-import net.minecraft.state.property.DirectionProperty;
-import net.minecraft.state.property.Properties;
-import net.minecraft.util.DyeColor;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
+public final class ChariotMind extends Block implements EntityBlock {
+    public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
+    public static final BooleanProperty LESSER = BooleanProperty.create("nonmaxlevel");
 
-public class ChariotMind extends BlockWithEntity {
-    public ChariotMind() {
-        super(
-            Settings.copy(ModBlocks.MIND_BLOCK).mapColor(DyeColor.LIGHT_GRAY)
-        );
-        setDefaultState(
-            this.stateManager.getDefaultState()
-                .with(FACING, Direction.NORTH)
-                .with(FOR_NOOBS, false)
-        );
-    }
-    public static final DirectionProperty FACING = Properties.HORIZONTAL_FACING;
-    // tempting, but dont' hurt feelings
-    public static final BooleanProperty FOR_NOOBS = BooleanProperty.of("nonmaxlevel");
-
-    @Override
-    protected void appendProperties(StateManager.Builder<Block, BlockState> builder) {
-        builder.add(FACING);
-        builder.add(FOR_NOOBS);
+    public ChariotMind(Properties properties) {
+        super(properties);
+        registerDefaultState(stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(LESSER, false));
     }
 
     @Override
-    public BlockState getPlacementState(ItemPlacementContext ctx) {
-        Direction horizontal = ctx.getHorizontalPlayerFacing();
-        return getDefaultState()
-            .with(
-                FACING,
-                ctx.getPlayer().isSneaking()
-                    ? horizontal
-                    : horizontal.getOpposite()
-            );
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+        builder.add(FACING, LESSER);
     }
 
     @Override
-    public BlockEntity createBlockEntity(BlockPos arg0, BlockState arg1) {
-        return new ChariotMindEntity(arg0, arg1);
+    public BlockState getStateForPlacement(BlockPlaceContext context) {
+        var direction = context.getHorizontalDirection();
+        return defaultBlockState().setValue(FACING, context.isSecondaryUseActive() ? direction : direction.getOpposite());
     }
 
     @Override
-    public BlockRenderType getRenderType(BlockState state) {
-        return BlockRenderType.MODEL;
+    public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
+        return new ChariotMindEntity(pos, state);
     }
 }

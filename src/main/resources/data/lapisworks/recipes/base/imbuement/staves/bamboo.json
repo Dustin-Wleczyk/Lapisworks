@@ -1,9 +1,0 @@
-{
-    "type": "lapisworks:amel_imbuement",
-    "normal": {
-        "item": "hexcasting:staff/bamboo"
-    },
-    "partamel": "lapisworks:staves/incomplete/bamboo",
-    "fullamel": "lapisworks:staves/amel_staff",
-    "cost": 10
-}

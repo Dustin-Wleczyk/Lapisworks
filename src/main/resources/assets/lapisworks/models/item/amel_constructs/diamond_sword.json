@@ -1,6 +1,6 @@
 {
-    "parent": "item/handheld",
-    "textures": {
-        "layer0": "lapisworks:item/amel_dsword"
-    }
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "lapisworks:item/amel_dsword"
+  }
 }

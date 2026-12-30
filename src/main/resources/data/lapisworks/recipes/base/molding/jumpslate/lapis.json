@@ -1,7 +1,0 @@
-{
-    "type": "lapisworks:mold_amel",
-    "input": {
-        "item": "lapisworks:amel_constructs/jumpslate/ameth"
-    },
-    "output": "lapisworks:amel_constructs/jumpslate/lapis"
-}

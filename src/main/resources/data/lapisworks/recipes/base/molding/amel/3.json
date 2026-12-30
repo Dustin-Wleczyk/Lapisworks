@@ -1,7 +1,0 @@
-{
-    "type": "lapisworks:mold_amel",
-    "input": {
-        "item": "lapisworks:amel2"
-    },
-    "output": "lapisworks:amel3"
-}

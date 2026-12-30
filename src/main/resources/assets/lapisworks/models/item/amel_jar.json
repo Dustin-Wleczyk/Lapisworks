@@ -1,7 +1,0 @@
-{
-    "parent": "item/generated",
-    "credits": "i tweaked a jar sprite from the jelly'n'jars mod a lil (uh are they gonna be mad?) (god save my art skills)",
-    "textures": {
-        "layer0": "lapisworks:item/amel_jar"
-    }
-}

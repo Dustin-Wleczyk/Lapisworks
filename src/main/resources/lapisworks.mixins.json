@@ -1,49 +1,9 @@
 {
-	"required": true,
-	"package": "com.luxof.lapisworks.mixin",
-	"compatibilityLevel": "JAVA_17",
-	"mixins": [
-		"LivingEntityMixin",
-		"PlayerBasedCastEnvMixin",
-		"EntityMixin",
-		"GuiSpellcastingMixin",
-		"PlayerEntityMixin",
-		"ServerPlayerEntityMixin",
-		"PatternRegistryManifestMixin",
-		"VillagerEntityMixin",
-		"CastingEnvironmentMixin",
-		"CircleExecutionStateMixin",
-		"ItemRendererMixin",
-		"CircleExecutionStateMixin2",
-		"PatternIotaMixin",
-		"OpMakeBattery$SpellMixin",
-		"BlockEntityAbstractImpetusMixin",
-		"LoseJobOnSiteLossTaskMixin",
-		"IotaAccessor",
-		"ItemEntityMixin",
-		"PlayerBasedCastEnvAccessor",
-		"PatternProcessorMixin",
-		"MishapDisallowedSpellMixin",
-		"HexAPIMixin",
-		"ClientPlayNetworkHandlerMixin",
-		"CollarControllableEntityMixin",
-		"MobEntityRendererMixin",
-		"AbstractClientPlayerEntityMixin",
-		"ClientCastingStackMixin",
-		"StatusEffectInstanceMixin",
-		"ServerWorldMixin",
-		"OpFlight$CompanionMixin",
-		"ChunkSerializerMixin",
-		"FrameForEachMixin",
-		"AnvilScreenHandlerMixin",
-		"EnchantmentHelperMixin",
-
-		"FabricXplatImplMixin"
-	],
-	"injectors": {
-		"defaultRequire": 1
-	},
-	"overwrites": {
-		"requireAnnotations": true
-	}
+  "required": true,
+  "package": "com.luxof.lapisworks.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixinextras": {"minVersion": "0.5.5"},
+  "mixins": ["JumpSlateDiscovery", "SimpleImpetusDrawings", "SimpleImpetusTempo", "JackVillagerProfessions", "LegacyEnchantedSentinel", "CraftMediaCondenser", "AmelEnchantedBookAnvil", "AmelBookEnchantments", "AmelSwordRepair", "TotemNecklaceProtection", "CollarFlightEffects", "CollarInvisibility", "CircleHolderHandsMixin", "ChalkPlacement", "GreatBodyEnchantmentEffects", "LegacyBodilyEnhancements", "WornCastingRingAccess"],
+  "client": ["CollarWorldSpirals", "WornCastingRingGrid"],
+  "injectors": { "defaultRequire": 1 }
 }

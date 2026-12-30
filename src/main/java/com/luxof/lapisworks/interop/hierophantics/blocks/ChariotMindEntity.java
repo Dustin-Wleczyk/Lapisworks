@@ -1,72 +1,48 @@
 package com.luxof.lapisworks.interop.hierophantics.blocks;
 
+import at.petrak.hexcasting.api.block.HexBlockEntity;
 import com.luxof.lapisworks.interop.hierophantics.Chariot;
-import com.luxof.lapisworks.interop.hierophantics.data.Amalgamation;
+import com.luxof.lapisworks.interop.hierophantics.data.AmalgamationIota;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.GlobalPos;
+import net.minecraft.core.UUIDUtil;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.storage.ValueInput;
+import net.minecraft.world.level.storage.ValueOutput;
 
 import java.util.List;
+import java.util.UUID;
 
-import net.minecraft.block.Block;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.nbt.NbtElement;
-import net.minecraft.nbt.NbtList;
-import net.minecraft.network.listener.ClientPlayPacketListener;
-import net.minecraft.network.packet.Packet;
-import net.minecraft.network.packet.s2c.play.BlockEntityUpdateS2CPacket;
-import net.minecraft.server.world.ServerWorld;
-import net.minecraft.util.math.BlockPos;
+public final class ChariotMindEntity extends HexBlockEntity {
+    private UUID originId = UUID.randomUUID();
+    private AmalgamationIota.Data configured;
 
-import org.jetbrains.annotations.Nullable;
-
-public class ChariotMindEntity extends BlockEntity {
-    public NbtCompound storedAmalgamationNbt;
     public ChariotMindEntity(BlockPos pos, BlockState state) {
-        super(Chariot.CHARIOT_MIND_ENTITY_TYPE, pos, state);
-        storedAmalgamationNbt = new Amalgamation(
-            pos,
-            state.get(ChariotMind.FOR_NOOBS),
-            0,
-            0.0,
-            List.of()
-        ).serialize();
+        super(Chariot.MIND_ENTITY.get(), pos, state);
     }
 
-    public Amalgamation getAmalgamation(ServerWorld world) {
-        return new Amalgamation(storedAmalgamationNbt, world);
-    }
-    /** basically yoinks the amalgamation but without the hex. */
-    public Amalgamation getAmalgamationClient() {
-        return new Amalgamation(storedAmalgamationNbt);
-    }
-    public NbtList getHexClient() {
-        return storedAmalgamationNbt.getList("hex", NbtElement.COMPOUND_TYPE);
+    public AmalgamationIota.Data data() {
+        if (configured == null) {
+            return new AmalgamationIota.Data(GlobalPos.of(getLevel().dimension(), getBlockPos()), originId,
+                    getBlockState().getValue(ChariotMind.LESSER), 0, 0, List.of());
+        }
+        return configured;
     }
 
-    public void save() {
-        markDirty();
-        world.updateListeners(pos, getCachedState(), getCachedState(), Block.NOTIFY_LISTENERS);
+    public void update(AmalgamationIota.Data next) {
+        configured = next;
+        sync();
     }
 
     @Override
-    public void writeNbt(NbtCompound nbt) {
-        super.writeNbt(nbt);
-        nbt.put("amalgam", storedAmalgamationNbt);
+    protected void saveModData(ValueOutput output) {
+        output.store("origin_id", UUIDUtil.CODEC, originId);
+        if (configured != null) output.store("amalgam", AmalgamationIota.DATA.codec(), configured);
     }
 
     @Override
-    public void readNbt(NbtCompound nbt) {
-        super.readNbt(nbt);
-        storedAmalgamationNbt = nbt.getCompound("amalgam");
-    }
-
-    @Override @Nullable
-    public Packet<ClientPlayPacketListener> toUpdatePacket() {
-        return BlockEntityUpdateS2CPacket.create(this);
-    }
-
-    @Override
-    public NbtCompound toInitialChunkDataNbt() {
-        return createNbt();
+    protected void loadModData(ValueInput input) {
+        originId = input.read("origin_id", UUIDUtil.CODEC).orElse(originId);
+        configured = input.read("amalgam", AmalgamationIota.DATA.codec()).orElse(null);
     }
 }

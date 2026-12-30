@@ -1,5 +1,1 @@
-{
-    "variants": {
-        "": { "model": "lapisworks:block/chalk_model" }
-    }
-}
+{"variants":{"":{"model":"lapisworks:block/big_chalk"}}}
